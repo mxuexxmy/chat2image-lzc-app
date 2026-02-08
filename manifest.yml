@@ -1,0 +1,19 @@
+lzc-sdk-version: "0.1"
+name: Chat2Image
+package: xyz.mxue.chat2iamge
+version: 0.0.1
+description: 将gpt消息转换为图片
+homepage: https://github.com/reckless-huang/gpt2img
+author: reckless-huang
+application:
+  subdomain: chat2image
+  background_task: false
+  multi_instance: true
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://Chat2Image.xyz.mxue.chat2iamge.lzcapp:18080/
+services:
+  Chat2Image:
+    image: registry.lazycat.cloud/mxuexxmy/xxmymxue/chat2image:805e16d820256f6e

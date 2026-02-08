@@ -1,0 +1,30 @@
+{
+  "name": "Chat2Image",
+  "package": "xyz.mxue.chat2iamge",
+  "description": "将gpt消息转换为图片",
+  "homepage": "https://github.com/reckless-huang/gpt2img",
+  "author": "reckless-huang",
+  "app_features": [
+    "multi_instance"
+  ],
+  "subdomain": "chat2image",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "Chat2Image_18081_18080": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_xxmymxue_chat2image": {
+    "originalImage": "xxmymxue/chat2image",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/xxmymxue/chat2image:805e16d820256f6e",
+    "timestamp": "2025-02-18T12:49:41.606Z"
+  }
+}

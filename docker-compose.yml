@@ -1,0 +1,5 @@
+services:
+  Chat2Image:
+    image: xxmymxue/chat2image
+    ports:
+      - 18081:18080
